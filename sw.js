@@ -1,6 +1,6 @@
 // 앱 설치용 최소 서비스워커: 껍데기 화면만 저장해 두고, 플래너 데이터는 항상 Apps Script에서 새로 받아옵니다.
-const CACHE = 'gl-planner-shell-v2';
-const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
+const CACHE = 'gl-planner-shell-v3';
+const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png?v=2', './icon-512.png?v=2', './icon-maskable-512.png?v=2'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
